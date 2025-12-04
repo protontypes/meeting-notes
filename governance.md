@@ -20,9 +20,11 @@ This person runs the meetings.
 
 ## Finances
 
-If you have beeen to the last three meetings, you get a vote for how anything over $500 is spent.
+If you have been to the last three meetings, you get a vote for how anything over $500 is spent.
 
 A clear majority of at least 75% is needed for these financial decisions.
+
+Any expenses to GNOME, our current fiscal host, must be cc'ed to Richard Littauer (GNOME liaison) and Tobias Augsburger (project lead) at present.
 
 ## Code of Conduct Committee
 
